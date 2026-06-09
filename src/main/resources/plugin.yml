@@ -1,0 +1,16 @@
+name: LangChecker
+description: $description
+version: '$version'
+
+main: "io.github.enzo17101.LangCheckerPlugin"
+api-version: '1.21.11'
+load: POSTWORLD
+
+authors: [ Enzo Creuzet ]
+website: https://github.com/Enzo17101
+
+commands:
+  lang:
+    description: Shows the language of a player
+    usage: /lang <player>
+    permission: langchecker.admin
